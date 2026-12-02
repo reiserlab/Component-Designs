@@ -4,7 +4,19 @@
     <meta charset="utf-8">
     <title>Redirecting...</title>
     <script>
-        window.onload = function () {window.location.href = window.location.href.replace("reiserlab.github.io/Component-Designs", "reiserlab.github.io/Fly-Lab-Gear");}
+        (function () {
+            var prefix = "/Component-Designs";
+            var path = window.location.pathname;
+            if (path.toLowerCase().indexOf(prefix.toLowerCase()) !== 0) {
+                return;
+            }
+            window.location.replace(
+                "https://reiserlab.org/Fly-Lab-Gear" +
+                    path.slice(prefix.length) +
+                    window.location.search +
+                    window.location.hash
+            );
+        })();
     </script>
 </head>
 <body>

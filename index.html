@@ -1,14 +1,27 @@
 <!DOCTYPE html>
 <html>
-  <meta charset="utf-8">
-  <title>Redirecting to Fly Lab Gear...</title>
-  <meta http-equiv="refresh" content="0; URL=https://reiserlab.github.io/Fly-Lab-Gear/">
-  <link rel="canonical" href="https://reiserlab.github.io/Fly-Lab-Gear/">
-  <script>
-        window.onload = function () {window.location.href = window.location.href.replace("reiserlab.github.io/Component-Designs", "reiserlab.github.io/Fly-Lab-Gear");}
-    </script>    
+<head>
+    <meta charset="utf-8">
+    <title>Redirecting to Fly Lab Gear...</title>
+    <meta http-equiv="refresh" content="0; URL=https://reiserlab.org/Fly-Lab-Gear/">
+    <link rel="canonical" href="https://reiserlab.org/Fly-Lab-Gear/">
+    <script>
+        (function () {
+            var prefix = "/Component-Designs";
+            var path = window.location.pathname;
+            if (path.toLowerCase().indexOf(prefix.toLowerCase()) !== 0) {
+                return;
+            }
+            window.location.replace(
+                "https://reiserlab.org/Fly-Lab-Gear" +
+                    path.slice(prefix.length) +
+                    window.location.search +
+                    window.location.hash
+            );
+        })();
+    </script>
 </head>
 <body>
-    <p>Redirecting to <a href="https://reiserlab.github.io/Fly-Lab-Gear/">https://reiserlab.github.io/Fly-Lab-Gear/</a></p>
+    <p>Redirecting to <a href="https://reiserlab.org/Fly-Lab-Gear/">https://reiserlab.org/Fly-Lab-Gear/</a></p>
 </body>
 </html>
